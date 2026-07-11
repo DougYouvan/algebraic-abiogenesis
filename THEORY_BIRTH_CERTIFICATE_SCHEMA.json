@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Algebraic Abiogenesis Theory Birth Certificate",
+  "type": "object",
+  "required": [
+    "signature",
+    "substrate",
+    "term_universe",
+    "model_ecology",
+    "basis",
+    "certification",
+    "maturity",
+    "novelty_status"
+  ],
+  "properties": {
+    "signature": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["anonymous_symbol", "arity"],
+        "properties": {
+          "anonymous_symbol": {"type": "string"},
+          "arity": {"type": "integer", "minimum": 0}
+        }
+      }
+    },
+    "substrate": {
+      "type": "object",
+      "required": ["carrier_orders", "generation_method", "target_laws_supplied"],
+      "properties": {
+        "carrier_orders": {"type": "array", "items": {"type": "integer"}},
+        "generation_method": {"type": "string"},
+        "target_laws_supplied": {"type": "boolean"}
+      }
+    },
+    "term_universe": {
+      "type": "object",
+      "required": ["variables", "term_count"],
+      "properties": {
+        "variables": {"type": "array", "items": {"type": "string"}},
+        "term_count": {"type": "integer", "minimum": 1},
+        "construction": {"type": "string"}
+      }
+    },
+    "model_ecology": {
+      "type": "object",
+      "required": ["model_count", "cross_order", "identity_overlap_rule"],
+      "properties": {
+        "model_count": {"type": "integer", "minimum": 1},
+        "cross_order": {"type": "boolean"},
+        "identity_overlap_rule": {"type": "string"}
+      }
+    },
+    "basis": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "certification": {
+      "type": "object",
+      "properties": {
+        "exact_finite_evaluation": {"type": "boolean"},
+        "bounded_consequence_count": {"type": "integer"},
+        "unexplained_after_basis": {"type": "integer"},
+        "countermodel_status": {"type": "string"},
+        "word_problem_status": {"type": "string"}
+      }
+    },
+    "maturity": {
+      "type": "object",
+      "required": ["level", "label"],
+      "properties": {
+        "level": {"type": "integer", "minimum": 0, "maximum": 10},
+        "label": {"type": "string"}
+      }
+    },
+    "novelty_status": {
+      "type": "string",
+      "enum": [
+        "not_audited",
+        "known_calibration",
+        "candidate_original",
+        "equivalence_match_found",
+        "specialist_confirmed"
+      ]
+    }
+  }
+}

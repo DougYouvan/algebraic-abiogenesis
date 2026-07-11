@@ -1,0 +1,6 @@
+stage,signature,models,orders,common_identity_pairs,residual_after_current_explanation,basis_size,promotion,status
+naive collision search,one ternary,7,"3;4",41,0,1,no,"all recurrence explained by diagonal idempotence"
+local residual-fertility search,one ternary,11,"3;4",41,0,1,no,"individual fertility did not recur globally"
+cross-order theory ecology,one ternary,4,"3;4",543,502,1,calibration,"largest cross-order clique recovered m(x,y,y)=x"
+completed calibration,one ternary,4,"3;4",543,0,1,yes,"convergent normal form, free algebras, and exact model count"
+mature pilot,two binary,multiple,"2;3;4",not comparable,not comparable,6,yes,"Level 7 cycle; known reduct plus candidate expansion theory"

@@ -1,0 +1,35 @@
+{
+  "signature": [
+    {"anonymous_symbol": "m", "arity": 3}
+  ],
+  "substrate": {
+    "carrier_orders": [3, 4],
+    "generation_method": "evolution of anonymous finite ternary tables under generic semantic-fertility criteria",
+    "target_laws_supplied": false
+  },
+  "term_universe": {
+    "variables": ["x", "y", "z"],
+    "term_count": 300,
+    "construction": "3 variables, all 27 one-operation terms, and 270 deterministically sampled one-inner-operation terms"
+  },
+  "model_ecology": {
+    "model_count": 4,
+    "cross_order": true,
+    "identity_overlap_rule": "maximal cross-order clique at residual identity overlap >= 500"
+  },
+  "basis": [
+    "m(x,y,y)=x"
+  ],
+  "certification": {
+    "exact_finite_evaluation": true,
+    "bounded_consequence_count": 543,
+    "unexplained_after_basis": 0,
+    "countermodel_status": "basis holds exactly in all selected models; nonconsequences are separated in the free normal-form model",
+    "word_problem_status": "decidable by the convergent rule m(u,v,v) -> u"
+  },
+  "maturity": {
+    "level": 5,
+    "label": "syntactic maturity"
+  },
+  "novelty_status": "known_calibration"
+}

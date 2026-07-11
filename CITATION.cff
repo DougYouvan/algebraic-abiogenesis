@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the software release and the companion manuscript when available."
+title: "Algebraic Abiogenesis Methodology"
+type: software
+authors:
+  - family-names: "Youvan"
+    given-names: "Douglas C."
+version: "1.5.0"
+date-released: "2026-07-11"
+abstract: >-
+  A signature-independent, operation-first framework for forming candidate
+  equational theories from anonymous finite operations through exact term-function
+  congruences, explanation-subtracted fertility, cross-order theory ecologies,
+  recursive theory peeling, and counterexample-guided refinement. The repository
+  includes a reproducible ternary-signature calibration and benchmark protocol.
+keywords:
+  - abstract algebra
+  - universal algebra
+  - automated mathematical discovery
+  - finite algebras
+  - term rewriting
+  - automated reasoning
+  - evolutionary computation
+  - reproducible research

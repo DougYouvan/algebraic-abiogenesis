@@ -1,0 +1,130 @@
+{
+  "methodology_version": "1.5",
+  "term_universe_size": 300,
+  "naive_cohort": {
+    "models": 7,
+    "orders": [
+      3,
+      4
+    ],
+    "common_identity_pairs": 41,
+    "unexplained_after_diagonal_idempotence": 0
+  },
+  "residual_fertility_cohort": {
+    "models": 11,
+    "orders": [
+      3,
+      4
+    ],
+    "common_identity_pairs": 41,
+    "unexplained_after_diagonal_idempotence": 0,
+    "conclusion": "Local fertility without theory recurrence is rejected."
+  },
+  "theory_ecology": {
+    "overlap_threshold": 500,
+    "maximal_cliques": [
+      [
+        "n3_s11",
+        "n3_s15"
+      ],
+      [
+        "n3_s12",
+        "n4_s14"
+      ],
+      [
+        "n3_s12",
+        "n3_s13",
+        "n3_s14",
+        "n4_s17"
+      ]
+    ],
+    "cross_order_cliques": [
+      [
+        "n3_s12",
+        "n4_s14"
+      ],
+      [
+        "n3_s12",
+        "n3_s13",
+        "n3_s14",
+        "n4_s17"
+      ]
+    ],
+    "selected_clique": [
+      "n3_s12",
+      "n3_s13",
+      "n3_s14",
+      "n4_s17"
+    ]
+  },
+  "coherent_ternary_calibration": {
+    "models": 4,
+    "orders": [
+      3,
+      4
+    ],
+    "common_identity_pairs": 543,
+    "unexplained_after_diagonal_idempotence": 502,
+    "right_cancellation_law": "m(x,y,y)=x",
+    "right_cancellation_law_holds": true,
+    "unexplained_after_right_cancellation": 0,
+    "simplest_unexplained_identities": [
+      [
+        "x",
+        "m(x,y,y)"
+      ],
+      [
+        "x",
+        "m(x,z,z)"
+      ],
+      [
+        "y",
+        "m(y,x,x)"
+      ],
+      [
+        "y",
+        "m(y,z,z)"
+      ],
+      [
+        "z",
+        "m(z,x,x)"
+      ],
+      [
+        "z",
+        "m(z,y,y)"
+      ],
+      [
+        "m(x,x,x)",
+        "m(x,y,y)"
+      ],
+      [
+        "m(x,x,x)",
+        "m(x,z,z)"
+      ],
+      [
+        "m(x,y,y)",
+        "m(x,z,z)"
+      ],
+      [
+        "m(y,x,x)",
+        "m(y,y,y)"
+      ]
+    ]
+  },
+  "calibration_variety": {
+    "basis": [
+      "m(x,y,y)=x"
+    ],
+    "rewrite_rule": "m(u,v,v) -> u",
+    "labeled_model_count_formula": "n^(n^3-n^2)",
+    "initial_counts": {
+      "1": 1,
+      "2": 16,
+      "3": 387420489,
+      "4": 79228162514264337593543950336
+    },
+    "free_rank_one_order": 1,
+    "free_rank_two": "countably infinite",
+    "word_problem": "decidable by unique recursive normal form"
+  }
+}
